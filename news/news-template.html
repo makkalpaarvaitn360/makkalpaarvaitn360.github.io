@@ -1,207 +1,126 @@
 <!DOCTYPE html>
 <html lang="ta">
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>செய்தி தலைப்பு | மக்கள் பார்வை – TN 360°</title>
-
-  <meta name="description"
-        content="செய்தியின் சுருக்கமான விளக்கம் இங்கே வரும். மக்கள் பார்வை – TN 360°">
-
+  <meta name="description" content="செய்தியின் சுருக்கமான விளக்கம் இங்கே வரும். மக்கள் பார்வை – TN 360°">
+  <!-- Keep noindex on this reusable template. Set index, follow on each published article. -->
   <meta name="robots" content="noindex, follow">
-
-  <link rel="canonical"
-        href="https://makkalpaarvaitn360.in/news/news-template.html">
-
-  <!-- Open Graph -->
+  <link rel="canonical" href="https://makkalpaarvaitn360.in/news/news-template.html">
   <meta property="og:type" content="article">
-  <meta property="og:title"
-        content="செய்தி தலைப்பு | மக்கள் பார்வை – TN 360°">
-  <meta property="og:description"
-        content="செய்தியின் சுருக்கமான விளக்கம் இங்கே வரும்.">
-  <meta property="og:url"
-        content="https://makkalpaarvaitn360.in/news/news-template.html">
-  <meta property="og:image"
-        content="https://makkalpaarvaitn360.in/images/article-image.jpg">
-  <meta property="og:site_name"
-        content="மக்கள் பார்வை – TN 360°">
+  <meta property="og:title" content="செய்தி தலைப்பு | மக்கள் பார்வை – TN 360°">
+  <meta property="og:description" content="செய்தியின் சுருக்கமான விளக்கம் இங்கே வரும்.">
+  <meta property="og:url" content="https://makkalpaarvaitn360.in/news/news-template.html">
+  <meta property="og:image" content="https://makkalpaarvaitn360.in/images/article-image.jpg">
+  <meta property="og:site_name" content="மக்கள் பார்வை – TN 360°">
   <meta property="og:locale" content="ta_IN">
-
   <style>
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, "Noto Sans Tamil", sans-serif;
-      background: #f5f6f8;
-      color: #202124;
-      line-height: 1.8;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .header {
-      background: #111318;
-      color: #fff;
-      padding: 18px 20px;
-    }
-
-    .header-inner {
-      max-width: 1000px;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 22px;
-      font-weight: 700;
-    }
-
-    .brand span {
-      display: block;
-      font-size: 12px;
-      opacity: 0.75;
-      font-weight: 400;
-    }
-
-    .home-btn {
-      padding: 8px 14px;
-      border: 1px solid #555;
-      border-radius: 8px;
-      font-size: 14px;
-    }
-
-    .article-container {
-      max-width: 900px;
-      margin: 35px auto;
-      padding: 0 18px;
-    }
-
-    .category {
-      display: inline-block;
-      background: #111318;
-      color: #fff;
-      padding: 5px 12px;
-      border-radius: 5px;
-      font-size: 13px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      font-size: 38px;
-      line-height: 1.3;
-      margin-bottom: 15px;
-    }
-
-    .article-meta {
-      color: #666;
-      font-size: 14px;
-      margin-bottom: 25px;
-    }
-
-    .article-image {
-      width: 100%;
-      display: block;
-      border-radius: 12px;
-      margin-bottom: 25px;
-    }
-
-    .article-content {
-      background: #fff;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
-
-    .article-content p {
-      font-size: 18px;
-      margin-bottom: 20px;
-    }
-
-    .article-content h2 {
-      font-size: 25px;
-      margin: 30px 0 12px;
-    }
-
-    .source-box {
-      margin-top: 30px;
-      padding: 18px;
-      background: #f0f1f3;
-      border-left: 4px solid #111318;
-      border-radius: 5px;
-    }
-
-    .share-box {
-      margin-top: 25px;
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .share-btn {
-      padding: 9px 14px;
-      border-radius: 7px;
-      background: #111318;
-      color: #fff;
-      font-size: 14px;
-    }
-
-    .contact-box {
-      margin-top: 30px;
-      padding: 22px;
-      background: #111318;
-      color: #fff;
-      border-radius: 10px;
-    }
-
-    .contact-box a {
-      color: #fff;
-      text-decoration: underline;
-    }
-
-    footer {
-      margin-top: 50px;
-      padding: 25px 18px;
-      background: #111318;
-      color: #ccc;
-      text-align: center;
-      font-size: 13px;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, "Noto Sans Tamil", sans-serif; background: #f5f6f8; color: #202124; line-height: 1.8; }
+    a { color: inherit; }
+    .header { background: #111318; color: #fff; padding: 18px 20px; }
+    .header-inner { max-width: 1000px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-size: 22px; font-weight: 700; }
+    .brand span { display: block; font-size: 12px; opacity: .75; font-weight: 400; }
+    .home-btn { padding: 8px 14px; border: 1px solid #555; border-radius: 8px; font-size: 14px; text-decoration: none; }
+    .article-container { max-width: 900px; margin: 35px auto; padding: 0 18px; }
+    .category { display: inline-block; background: #111318; color: #fff; padding: 5px 12px; border-radius: 5px; font-size: 13px; margin-bottom: 15px; }
+    h1 { font-size: 38px; line-height: 1.3; margin-bottom: 15px; }
+    .article-meta { color: #666; font-size: 14px; margin-bottom: 25px; }
+    .article-image { width: 100%; display: block; border-radius: 12px; margin-bottom: 25px; }
+    .article-content { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .article-content p { font-size: 18px; margin-bottom: 20px; }
+    .article-content h2 { font-size: 25px; margin: 30px 0 12px; }
+    .source-box { margin-top: 30px; padding: 18px; background: #f0f1f3; border-left: 4px solid #111318; border-radius: 5px; }
+    .source-box h2 { margin-top: 0; }
+    .source-box li { margin: 0 0 12px 20px; overflow-wrap: anywhere; }
+    .source-box a { color: #164e9b; text-decoration: underline; }
+    .share-box { margin-top: 25px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .share-btn { padding: 9px 14px; border-radius: 7px; background: #111318; color: #fff; font-size: 14px; text-decoration: none; }
+    .contact-box { margin-top: 30px; padding: 22px; background: #111318; color: #fff; border-radius: 10px; }
+    .contact-box a { color: #fff; text-decoration: underline; }
+    footer { margin-top: 50px; padding: 25px 18px; background: #111318; color: #ccc; text-align: center; font-size: 13px; }
     @media (max-width: 700px) {
-
-      h1 {
-        font-size: 28px;
-      }
-
-      .article-content {
-        padding: 20px;
-      }
-
-      .article-content p {
-        font-size: 17px;
-      }
-
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
+      h1 { font-size: 28px; }
+      .article-content { padding: 20px; }
+      .article-content p { font-size: 17px; }
+      .header-inner { flex-direction: column; align-items: flex-start; }
     }
-
   </style>
+  <!-- Replace every placeholder in the JSON-LD when publishing an article. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "செய்தி தலைப்பு",
+    "description": "செய்தியின் சுருக்கமான விளக்கம்",
+    "datePublished": "YYYY-MM-DD",
+    "dateModified": "YYYY-MM-DD",
+    "author": { "@type": "Organization", "name": "மக்கள் பார்வை – TN 360°" },
+    "publisher": { "@type": "Organization", "name": "மக்கள் பார்வை – TN 360°", "logo": { "@type": "ImageObject", "url": "https://makkalpaarvaitn360.in/logo.png" } },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://makkalpaarvaitn360.in/news/your-article-slug.html" },
+    "image": ["https://makkalpaarvaitn360.in/images/article-image.jpg"]
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">மக்கள் பார்வை – TN 360°<span>மக்களின் குரல் • உண்மையான தகவல்</span></div>
+      <a class="home-btn" href="https://makkalpaarvaitn360.in/">முகப்புப் பக்கம்</a>
+    </div>
+  </header>
 
-  <!-- NewsArticle Structured Data
+  <main class="article-container">
+    <span class="category">செய்தி வகை</span>
+    <h1>செய்தி தலைப்பு</h1>
+    <div class="article-meta">வெளியீட்டு தேதி: [தேதி] · மக்கள் பார்வை – TN 360° · [இடம்]</div>
+
+    <img class="article-image" src="../images/article-image.jpg" alt="செய்திக்குத் தொடர்புடைய படம்">
+
+    <article class="article-content">
+      <p>செய்தியின் தொடக்கச் சுருக்கம் இங்கே எழுதவும்.</p>
+
+      <h2>முக்கிய விவரங்கள்</h2>
+      <p>அதிகாரப்பூர்வ ஆதாரம் உறுதிப்படுத்தும் தகவல்களை மட்டும் இங்கே எழுதவும்.</p>
+
+      <h2>பொதுமக்கள் தெரிந்துகொள்ள வேண்டியது</h2>
+      <p>அறிவிப்பில் உள்ள நடைமுறைத் தகவல்கள், காலக்கெடு அல்லது பாதுகாப்பு வழிமுறைகளை மட்டும் சேர்க்கவும். ஆதாரத்தில் இல்லாத ஆலோசனைகளை அதிகாரப்பூர்வ அறிவிப்பாகக் காட்ட வேண்டாம்.</p>
+
+      <section class="source-box" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">ஆதாரங்கள்</h2>
+        <ol>
+          <li>
+            <strong>வெளியிட்ட அமைப்பு:</strong> [அதிகாரப்பூர்வ அமைப்பின் பெயர்]<br>
+            <strong>அறிவிப்பு / ஆவணத் தலைப்பு:</strong> [அசல் தலைப்பு]<br>
+            <strong>வெளியீட்டு தேதி:</strong> [தேதி; கிடைத்தால் நேரம்]<br>
+            <strong>அசல் அதிகாரப்பூர்வ இணைப்பு:</strong> <a href="[OFFICIAL_SOURCE_URL]">அதிகாரப்பூர்வ அறிவிப்பைப் பார்க்கவும்</a>
+          </li>
+        </ol>
+      </section>
+
+      <div class="share-box">
+        <a class="share-btn" href="https://wa.me/?text=மக்கள்%20பார்வை%20–%20TN%20360°">WhatsApp-ல் பகிரவும்</a>
+      </div>
+
+      <div class="contact-box">
+        <strong>செய்தி / திருத்தம் தொடர்பாக</strong>
+        <p>தகவல் திருத்தம் அல்லது செய்தி தொடர்பான தகவல்களுக்கு மக்கள் பார்வை – TN 360°-ஐ தொடர்புகொள்ளவும்.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>© மக்கள் பார்வை – TN 360° · அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</footer>
+</body>
+</html>
+
+<!-- ஆசிரியர் சரிபார்ப்பு — வெளியிடுவதற்கு முன்:
+1. அசல் அதிகாரப்பூர்வ ஆதார URL-ஐ திறந்து சரிபார்க்கவும்.
+2. வெளியிட்ட அமைப்பு, ஆவணத் தலைப்பு, தேதி/நேரம் மற்றும் முக்கிய விவரங்களை ஒப்பிடவும்.
+3. ஆதாரம் உறுதிப்படுத்தாத கூற்றுகள், எண்கள், இடங்கள் அல்லது மேற்கோள்களை நீக்கவும்.
+4. ஆதாரம் இல்லாத placeholder-களை நீக்கி உண்மையான நேரடி இணைப்பைச் சேர்க்கவும்.
+5. வெளியிடும் கட்டுரையில் robots = index, follow; தனித்த canonical, OG metadata மற்றும் JSON-LD விவரங்களை அமைக்கவும்.
+6. சமூக ஊடக caption-க்கு பின் தனியாக “ஆதாரங்கள் / Sources” பகுதியையும் நேரடி அதிகாரப்பூர்வ இணைப்புகளையும் சேர்க்கவும்.
+7. சரிபார்க்க முடியாவிட்டால் வெளியீட்டை நிறுத்தி வைக்கவும்.
+-->
